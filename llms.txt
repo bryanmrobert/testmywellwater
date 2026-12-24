@@ -1,6 +1,6 @@
 # Test My Well Water
 
-> Independent, source-cited directory of private well water testing options in the US (health departments, state/university programs, certified labs, fees, state laws). Published by Robert Companies LLC. Informational only, not medical advice. Last updated 2026-10-23. Contact: testmywellwater@robertcompanies.com
+> Independent, source-cited directory of private well water testing options in the US (health departments, state/university programs, certified labs, fees, state laws). Published by Robert Companies LLC. Informational only, not medical advice. Last updated 2026-12-24. Contact: testmywellwater@robertcompanies.com
 
 ## Pages
 - [Test My Well Water](https://testmywellwater.com/): Find official, low-cost well water testing programs, certified labs and fees for your state, with sources cited on every page.
@@ -91,6 +91,8 @@
 - [Best Well Water Test Kits (Mail-In Certified Labs vs. DIY Strips)](https://testmywellwater.com/best-well-water-test-kits/): Compare mail-in lab well water test kits from Tap Score, Safe Home and ETR Labs with DIY strips and home bacteria tests, by situation: annual baseline, new home, arsenic or quick screen.
 - [Tap Score vs. Safe Home Well Water Test Kits](https://testmywellwater.com/tap-score-vs-safe-home/): Tap Score vs. Safe Home mail-in well water kits compared: how each works, labs, kit tiers, bacteria testing, reporting, turnaround and who each fits best.
 - [Well Water Testing for Home Buyers (FHA, VA & Private Sales)](https://testmywellwater.com/home-buyer-well-water-testing/): What FHA and VA loans require for well water testing, why lender tests need third-party collection, New Jersey's sale law, and when a mail-in kit helps buyers.
+- [2026 County Well Water Testing Price & Turnaround Index](https://testmywellwater.com/county-well-testing-price-index/): Compare well water testing fees and turnaround times across 55 counties in 14 states, with free and low-cost flags, filters and sources.
+- [Free & Low-Cost County Well Water Testing Tracker (2026)](https://testmywellwater.com/free-low-cost-well-water-testing/): Counties offering free, subsidized or low-cost well water testing, grouped by state with eligibility notes, from 55 verified county guides.
 - [Well Water Guides](https://testmywellwater.com/guides/): Source-cited guides on choosing a well water test, sampling, odors and buying a home with a well.
 - [About](https://testmywellwater.com/about/): Test My Well Water is an independent, source-cited directory of private well water testing options, published by Robert Companies LLC.
 - [Disclaimer](https://testmywellwater.com/disclaimer/): Test My Well Water provides general information only and is not health, medical, legal or professional advice.
